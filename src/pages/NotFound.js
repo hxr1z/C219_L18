@@ -1,0 +1,16 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+
+function NotFound() {
+  return (
+    <div style={{ padding: '20px', textAlign: 'center' }}>
+      <h1 style={{ color: 'red' }}>404 - Page Not Found</h1>
+      <p>Oops! The page you are looking for does not exist.</p>
+      <Link to="/" style={{ textDecoration: 'underline', color: 'blue' }}>
+        Go back to Home
+      </Link>
+    </div>
+  );
+}
+
+export default NotFound;

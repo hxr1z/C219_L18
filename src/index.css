@@ -1,0 +1,122 @@
+/* Global Reset */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Header / Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  height: 50px; /* Adjust based on your actual logo file */
+  font-weight: 800;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e74c3c; /* Red color for links */
+  font-weight: 600;
+  margin-left: 2rem;
+  font-size: 1.1rem;
+}
+
+nav a.active {
+  color: #e74c3c;
+  border-bottom: 2px solid #e74c3c; /* Underline effect */
+}
+
+/* Page Container */
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Home Page */
+.hero-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+/* Diplomas Page */
+.school-nav {
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.school-nav a {
+  text-decoration: none;
+  color: #666;
+  margin-right: 2rem;
+  font-weight: 500;
+  padding-bottom: 10px;
+}
+
+.school-nav a.active {
+  color: #333;
+  border-bottom: 3px solid #333;
+}
+
+.diploma-list {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 1.5rem;
+  width: 300px;
+  font-weight: bold;
+}
+
+/* Register Page */
+form {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
+label { font-weight: 500; }
+.submit-btn {
+  background-color: #6fb9b8; /* Teal color from screenshot */
+  color: white;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.submit-btn:hover { background-color: #5aa8a7; }
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 4rem;
+  padding: 2rem;
+  border-top: 1px solid #eee;
+  font-size: 0.9rem;
+  color: #666;
+}
